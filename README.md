@@ -1,4 +1,5 @@
 # macOS Dock-Style Navigation
+![Repository views](https://visitor-badge.laobi.icu/badge?page_id=Laaouatni/mac-OS-nav)
 
 https://laaouatni.github.io/mac-OS-nav/
 
